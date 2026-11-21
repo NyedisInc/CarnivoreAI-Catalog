@@ -1,0 +1,18 @@
+{
+  "kind": "mod",
+  "id": "carnivore/info-mode",
+  "name": "info-mode",
+  "description": "Quiets the terminal transcript. Hides tool-call rows (Bash, Read, Edit...) and their output; a failed call stays as one short red line. A Carnivore call draws Calling /// carnivore while it runs, then one /// carnivore: line saying what it did, and cross-talk in and out draws one line too. A load guard denial shows its words once, in the gray row, with no red copy. ctrl+o still shows everything.",
+  "version": "1.0.0",
+  "author": "Carnivore",
+  "scope": [
+    "global"
+  ],
+  "hooks_modules": [
+    "./register.tsx"
+  ],
+  "api_version": 1,
+  "min_app_version": "1.0.0",
+  "license": "MIT",
+  "tier": "catalog"
+}
