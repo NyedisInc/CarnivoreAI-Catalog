@@ -1,7 +1,0 @@
-html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0b0b17; overflow: hidden; }
-:root { color-scheme: dark; }
-* { box-sizing: border-box; }
-#stage { position: relative; width: 100%; height: 100%; overflow: hidden; }
-#c { position: absolute; left: var(--x, 0); top: var(--y, 0); width: var(--w, 100%); height: var(--h, 100%); image-rendering: pixelated; outline: none; display: block; }
-/* look-toggle button (main.js): sits in the LOOK_BAR strip along the bottom edge that every layout leaves free; each skin styles it */
-#look { position: absolute; right: 4px; bottom: 2px; height: 18px; z-index: 30; margin: 0; padding: 0 7px; font: 700 11px/18px ui-monospace, Menlo, monospace; white-space: nowrap; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
