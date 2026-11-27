@@ -1,0 +1,4 @@
+[data-skin="terminal"], [data-skin="terminal"] body { background: #02161e; }
+[data-skin="terminal"] #c { image-rendering: auto; }
+[data-skin="terminal"] #look { background: #151a1c; color: #a0a8ae; border: 1px solid #1f2e30; border-radius: 2px; letter-spacing: .04em; }
+[data-skin="terminal"] #look:hover, [data-skin="terminal"] #look:focus-visible { color: #eaebed; border-color: #4fc1ff; outline: none; }
