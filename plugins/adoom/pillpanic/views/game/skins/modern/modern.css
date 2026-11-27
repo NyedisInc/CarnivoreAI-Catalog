@@ -122,6 +122,11 @@
 [data-skin="modern"][data-hud="split"] .hs { padding: 6px 12px; border-radius: 12px; background: linear-gradient(180deg, #24504f, #112d2e); box-shadow: inset 0 2px 6px rgba(0, 0, 0, .5), 0 0 0 2px #0e2425; }
 [data-skin="modern"][data-hud="split"] .hs.nx { align-items: flex-start; } [data-skin="modern"][data-hud="split"] .hs.sc, [data-skin="modern"][data-hud="split"] .hs.lv { align-items: flex-end; }
 [data-skin="modern"][data-hud="split"] .hs output { font-size: 24px; }
+[data-skin="modern"] #bar { background: rgba(17, 45, 46, 0.82); border-top: 1px solid rgba(95, 149, 133, 0.45); backdrop-filter: blur(4px); }
+[data-skin="modern"] #keys { font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", system-ui, sans-serif; color: #cfe6da; letter-spacing: .05em; }
+[data-skin="modern"] #keys kbd { font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", system-ui, sans-serif; background: rgba(248, 239, 220, 0.16); color: #fbf3de; border: 1px solid rgba(188, 220, 200, 0.45); border-radius: 5px; }
+[data-skin="modern"] #keys .k-rot kbd { background: rgba(255, 176, 112, 0.24); color: #fff5dc; border-color: #ff9a5e; }
+[data-skin="modern"] #keys .k-rot em { color: #ffd79e; }
 [data-skin="modern"] #look { font-family: ui-rounded, "SF Pro Rounded", "Avenir Next", system-ui, sans-serif; letter-spacing: .08em; color: #1b4a44; border: 0; border-radius: 9px; background: linear-gradient(180deg, #e8f3e4, #bcdcc8 60%, #a2c9b2); box-shadow: 0 0 0 2px #5f9585, 0 2px 0 2px #3f6f61, inset 0 2px 0 #fff; }
 [data-skin="modern"] #look:hover, [data-skin="modern"] #look:focus-visible { background: linear-gradient(180deg, #f3fcef, #c8e8d4); outline: none; }
 [data-skin="modern"] #look:active { transform: translateY(2px); box-shadow: 0 0 0 2px #5f9585, 0 0 0 2px #3f6f61, inset 0 2px 0 #fff; }

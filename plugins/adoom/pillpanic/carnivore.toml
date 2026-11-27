@@ -1,7 +1,7 @@
 schema = 2
 id = "pillpanic"
 name = "Pill Panic"
-version = "1.0.2"
+version = "1.0.3"
 kind = "plugin"
 description = "Adds a playable Dr. Mario-style falling-pill puzzle game widget you can drag and drop from the Widget Bar onto any dashboard, terminal layout, or widget tab. Features NES-accurate mechanics and live Terminal / 3D visual styles (press L to toggle)."
 author = "adoom"

@@ -1,0 +1,9 @@
+[data-skin="terminal"], [data-skin="terminal"] body { background: #02161e; }
+[data-skin="terminal"] #c { image-rendering: auto; }
+[data-skin="terminal"] #bar { background: rgba(2, 22, 30, 0.92); border-top: 1px solid #162a2e; }
+[data-skin="terminal"] #keys { color: #92a6ad; }
+[data-skin="terminal"] #keys kbd { background: #10232a; color: #eaebed; border: 1px solid #264148; }
+[data-skin="terminal"] #keys .k-rot kbd { color: #7cd8ff; border-color: #2f6c82; background: #0d2b36; }
+[data-skin="terminal"] #keys .k-rot em { color: #7cd8ff; }
+[data-skin="terminal"] #look { background: #151a1c; color: #a0a8ae; border: 1px solid #1f2e30; border-radius: 2px; letter-spacing: .04em; }
+[data-skin="terminal"] #look:hover, [data-skin="terminal"] #look:focus-visible { color: #eaebed; border-color: #4fc1ff; outline: none; }

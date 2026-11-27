@@ -11,7 +11,7 @@ A playable Dr. Mario-style falling-pill puzzle game widget for Carnivore (Plugin
 
 ## Controls
 
-- **Arrow keys:** Move pill left/right/down, navigate setup menu
-- **X / Z:** Rotate clockwise / counter-clockwise
+- **Arrow keys:** Move pill left/right/down, navigate setup menu (`↑` also rotates clockwise during play)
+- **↑ / Space / X / Z:** Rotate clockwise (`↑`, `Space`, `X`) or counter-clockwise (`Z`)
 - **Enter:** Start / pause / resume
 - **L:** Toggle between Terminal and 3D visual styles
