@@ -1,0 +1,38 @@
+schema = 2
+id = "pillpanic"
+name = "Pill Panic"
+version = "1.0.2"
+kind = "plugin"
+description = "Adds a playable Dr. Mario-style falling-pill puzzle game widget you can drag and drop from the Widget Bar onto any dashboard, terminal layout, or widget tab. Features NES-accurate mechanics and live Terminal / 3D visual styles (press L to toggle)."
+author = "adoom"
+license = "MIT"
+min_app_version = "1.16.9"
+icon = "pill"
+preview = "preview.png"
+
+[permissions]
+read = []
+write = []
+network = []
+
+[ui]
+popout = true
+
+[[ui.views]]
+name = "game"
+surfaces = ["panel"]
+files = [
+  "index.html",
+  "style.css",
+  "skins/modern/modern.css",
+  "skins/terminal/terminal.css",
+  "app.js",
+  "skins/modern/atlas-data.js",
+  "skins/modern/atlas-data-0.js",
+  "skins/modern/atlas-data-1.js",
+]
+
+[ui.views.fits]
+sizes = ["tall", "medium", "large", "full"]
+min = { w = 2, h = 4 }
+anySize = true
